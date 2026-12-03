@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/docreview/issue.schema.json",
+  "title": "DocReview issue",
+  "description": "One JSON object per line. Producers may add fields; consumers require these.",
+  "type": "object",
+  "required": ["issue_id", "paragraph_id", "review_status", "action"],
+  "additionalProperties": true,
+  "properties": {
+    "issue_id": {"type": "string", "minLength": 1},
+    "document_id": {"type": "string"},
+    "paragraph_id": {"type": "string", "pattern": "^P[0-9]{4,}$"},
+    "image_id": {"type": "string"},
+    "category": {"type": "string"},
+    "severity": {"enum": ["error", "pending", "polish", "info"]},
+    "review_status": {"enum": ["confirmed", "pending", "rejected"]},
+    "action": {"enum": ["comment", "direct_fix", "tracked_fix"]},
+    "original_text": {"type": "string"},
+    "find": {"type": "string", "minLength": 1},
+    "replace": {"type": "string"},
+    "explanation": {"type": "string"},
+    "suggestion": {"type": "string"},
+    "comment": {"type": "string"},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "page": {"type": ["integer", "null"], "minimum": 1},
+    "occurrence_policy": {
+      "enum": ["target_paragraph_only", "listed_paragraphs", "all_body_occurrences", "no_toc"]
+    },
+    "reviewer": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"action": {"enum": ["direct_fix", "tracked_fix"]}}},
+      "then": {"required": ["find"]}
+    }
+  ]
+}

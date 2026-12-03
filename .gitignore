@@ -1,0 +1,47 @@
+# Local Python and tool outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+work/
+out/
+
+# Never commit real review material or local feedback
+*.doc
+*.docx
+*.dotx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.zip
+*.7z
+*.rar
+local/
+*.local.json
+*.local.jsonl
+*.log
+session-export*/
+*-export*/
+.claude/settings.local.json
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.smoke/
+*.egg-info/
+.pytest_cache/
+.venv/
+.smoke*/
+.venv-check/
+build/

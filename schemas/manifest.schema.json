@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/docreview/manifest.schema.json",
+  "title": "DocReview extraction manifest",
+  "type": "object",
+  "required": ["schema_version", "source_name", "source_sha256", "page_mapping"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "source_name": {"type": "string"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_bytes": {"type": "integer", "minimum": 1},
+    "paragraph_count": {"type": "integer", "minimum": 0},
+    "image_count": {"type": "integer", "minimum": 0},
+    "page_mapping": {"const": "not_attempted"},
+    "review_packs": {"type": "integer", "minimum": 0}
+  }
+}

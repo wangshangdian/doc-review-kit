@@ -1,0 +1,13 @@
+DocReview Kit
+Copyright 2026 DocReview Kit contributors
+
+This product includes a preserved, unmodified copy of the Anthropic docx skill
+under vendor/anthropic-docx/, licensed under the Apache License 2.0. Its license
+text is at vendor/anthropic-docx/LICENSE.txt and its file hashes are recorded in
+vendor/anthropic-docx.sha256.json.
+
+Upstream project: https://github.com/anthropics/skills
+
+The preserved snapshot was the version loaded locally during the original
+document-review work. It is not represented as the latest upstream revision, and
+this project is not endorsed by Anthropic. See THIRD_PARTY_NOTICES.md.

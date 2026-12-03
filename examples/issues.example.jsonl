@@ -1,0 +1,4 @@
+# Example issue JSONL (all values fictional)
+
+{"issue_id":"SYN-001","paragraph_id":"P0001","category":"text","review_status":"confirmed","action":"tracked_fix","original_text":"brave","find":"brave","replace":"careful","explanation":"Synthetic demonstration of a reviewed replacement.","comment":"Review this synthetic tracked change."}
+{"issue_id":"SYN-002","paragraph_id":"P0002","category":"logic","review_status":"pending","action":"comment","original_text":"Second paragraph.","explanation":"Synthetic example of evidence that needs human confirmation.","comment":"Confirm against the actual test evidence; do not auto-rewrite."}
